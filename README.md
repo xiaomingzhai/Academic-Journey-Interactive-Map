@@ -41,17 +41,16 @@ The institutions are stored in the `universities` array near the top of the `<sc
 
 | Field | Meaning |
 |---|---|
-| `id` | A unique number. It also sets the label color (`id % 11` picks one of 11 colors). |
+| `id` | A unique number. It also sets the color of the dot and its label (`id % 11` picks one of 11 colors). |
 | `name` | The name shown on the label, in the popup and in the sidebar |
 | `lat`, `lng` | Latitude and longitude in decimal degrees |
 | `note` | The location or note shown under the name |
 
-The current list has **92 entries**, grouped as follows:
+The current list has **88 entries**, grouped as follows:
 
 | Group | Count |
 |---|---|
-| United States: universities and organizations | 44 |
-| Other US organizations | 4 |
+| United States | 44 |
 | China, Hong Kong, Macau and Taiwan | 15 |
 | Ghana | 4 |
 | Germany | 5 |
@@ -70,6 +69,8 @@ The current list has **92 entries**, grouped as follows:
 | `flyToLocation(id)` | Zooms to a pin and opens its popup |
 | `fitBoundsToMarkers()` | Zooms out to show every pin |
 | `toggleLabels()` | Shows or hides the name labels |
+| `layoutLabels()` | Runs after every move or zoom. Puts every name beside its dot when there is room; otherwise in the nearest free space, linked to the dot by a colored line. Labels never overlap each other or cover another dot. |
+| `setLabelActive()` | Highlights a dot, its name and its line together when either is hovered |
 | `callGemini()`, `getUniInsights()`, `analyzeJourney()` | The optional AI features (Google Gemini) |
 
 ## Dependencies

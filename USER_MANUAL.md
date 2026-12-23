@@ -15,7 +15,7 @@ You need an internet connection, because the map tiles and libraries load online
 ┌──────────────────────┬─────────────────────────────────────────┐
 │ Academic Map         │                                         │
 │ ┌────────┬─────────┐ │                                         │
-│ │  92    │ Fit View│ │              World map with             │
+│ │  88    │ Fit View│ │              World map with             │
 │ │Visited │         │ │       pins and colored name labels      │
 │ └────────┴─────────┘ │                                         │
 │ [Analyze My Journey] │                                         │
@@ -35,7 +35,7 @@ You need an internet connection, because the map tiles and libraries load online
 | **Hide Names / Show Names on Map** | Turns the colored name labels on or off |
 | **Search to Add** | Adds a new pin by name |
 | **Institution list** | All institutions in alphabetical order. Click one to jump to it. |
-| **Map** | Drag to move and scroll to zoom. Click a pin for details. |
+| **Map** | Each institution is a colored dot with a name label in the same color. Drag to move and scroll to zoom. Click a dot for details. |
 
 ## 3. Exploring the map
 
@@ -44,7 +44,11 @@ You need an internet connection, because the map tiles and libraries load online
 - **Find an institution:** scroll the sidebar list and click its name. The map flies to it and opens its popup.
 - **See details:** click any pin. The popup shows the name, the location and two buttons: **✨ AI Insights** and **Remove**.
 - **See everything again:** click **Fit View**.
-- **Reduce clutter:** in crowded areas such as the US East Coast, the labels overlap. Click **Hide Names** to show pins only, or zoom in.
+- **Every name is always shown, and names never overlap.** When there's room, a name sits right beside its dot. In crowded areas it moves to the nearest free space, and a thin line in the same color links it to its dot.
+- **Matching a name to its dot:** hover over a dot or a name. The dot grows, and the name and its line are highlighted. Clicking a name opens that institution's popup.
+- **Crowded views:** the whole-world view has many connecting lines, because dozens of US institutions sit close together. Zoom in on a region for a cleaner view: most names then sit right beside their dots.
+- **Long names** wrap onto two lines.
+- **Hide all names:** click **Hide Names** to show only the dots.
 
 ## 4. Adding an institution
 
@@ -116,4 +120,4 @@ On small screens only the map is shown, and a header displays the institution co
 | A pin is in the wrong place | Correct its `lat` and `lng` in `index.html`. Make sure they aren't swapped. |
 | A search finds the wrong place | Add the city or country to the search, or use the map-click method instead. |
 | The AI buttons show an error | No API key has been set up (section 6). |
-| Labels overlap | Zoom in, or click **Hide Names**. |
+| The world view has many crossing lines | Zoom in on a region; names move beside their dots. Hover over a name to highlight its line. |
